@@ -1,48 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Website Image Optimizer</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<title>Image Optimizer</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="container">
-    <h1>Image Optimizer</h1>
-    <p class="subtitle">Upload an image to compress it</p>
 
-    <label for="imageInput" class="upload-label">
-      <span id="uploadText">Choose an image</span>
-      <input type="file" id="imageInput" accept="image/*" hidden>
-    </label>
+<h2>Image Optimizer</h2>
 
-    <div class="preview-wrap" id="previewWrap" style="display:none;">
-      <img id="preview" alt="Preview">
-    </div>
+<input type="file" id="fileInput" accept="image/*"><br><br>
 
-    <div class="info" id="infoBox" style="display:none;">
-      <div class="stat">
-        <span class="label">Original size</span>
-        <span class="value" id="originalSize">—</span>
-      </div>
-      <div class="stat">
-        <span class="label">Compressed size</span>
-        <span class="value" id="compressedSize">—</span>
-      </div>
-      <div class="stat saved" id="savedStat">
-        <span class="label">Saved</span>
-        <span class="value" id="savedPercent">—</span>
-      </div>
-    </div>
+Quality: <input type="range" id="qual" min="10" max="100" value="75">
+<span id="qualNum">75</span><br><br>
 
-    <label class="quality-control" id="qualityControl" style="display:none;">
-      Quality: <span id="qualityValue">70</span>%
-      <input type="range" id="qualitySlider" min="10" max="100" value="70">
-    </label>
+<p>Original: <span id="origSize">-</span></p>
+<p>Compressed: <span id="newSize">-</span></p>
 
-    <a id="downloadBtn" style="display:none;" download="optimized.jpg">Download Optimized Image</a>
-  </div>
+<img id="img" width="300"><br>
 
-  <script src="app.js"></script>
+<a id="dl" href="#">download image</a>
+
+<script src="app.js"></script>
 </body>
 </html>
